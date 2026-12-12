@@ -1,0 +1,6 @@
+# Скопируйте значения в локальный .env и замените заглушки своими данными.
+# YANDEX_API_KEY — API-ключ сервисного аккаунта Yandex Cloud.
+YANDEX_API_KEY=your_yandex_cloud_api_key
+
+# YANDEX_FOLDER_ID — ID каталога Yandex Cloud, где доступна модель.
+YANDEX_FOLDER_ID=your_yandex_cloud_folder_id
